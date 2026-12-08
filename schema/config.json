@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "zyxelgs1900",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "reboot",
+        "valueType": "switch",
+        "labelKey": "plugin.zyxelgs1900.deploy.reboot.label",
+        "default": false
+      }
+    ]
+  }
+}
