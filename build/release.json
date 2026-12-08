@@ -1,0 +1,66 @@
+{
+  "provider_type": "zyxelgs1900",
+  "repository": "certimate-go/plugin-provider-zyxelgs1900-deployer",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "source_commit": "8f21a73a870ef25e99790b849b1b4e4abd4f3575",
+  "build_run_id": "48040144849",
+  "artifacts": [
+    {
+      "os": "darwin",
+      "arch": "amd64",
+      "path": "build/darwin_amd64.zip",
+      "size": 5893101,
+      "sha256": "c68eeea650b9d66e611ab73a80d3ffa7dc3990bd7b7613a810872aaa13b2459e"
+    },
+    {
+      "os": "darwin",
+      "arch": "arm64",
+      "path": "build/darwin_arm64.zip",
+      "size": 5563237,
+      "sha256": "d9146e463185fbcd002f5d9d1449a855fc53f38d9b8bf086cdb849cf9db07a6b"
+    },
+    {
+      "os": "linux",
+      "arch": "amd64",
+      "path": "build/linux_amd64.zip",
+      "size": 5867757,
+      "sha256": "f2dc2e4e14017b4f126493a401ad72989368ac80157e31cb2de7a67a4e5f410f"
+    },
+    {
+      "os": "linux",
+      "arch": "arm",
+      "path": "build/linux_arm.zip",
+      "size": 5556232,
+      "sha256": "648f9b7a3706d4f61dc172b9e291b58d08c51098e21cf35d69efa7c8a0657575"
+    },
+    {
+      "os": "linux",
+      "arch": "arm64",
+      "path": "build/linux_arm64.zip",
+      "size": 5319976,
+      "sha256": "db5aec75bf7a9772aa518cb9d8617828024fa78a38d3aa496e172c2bf5854682"
+    },
+    {
+      "os": "windows",
+      "arch": "386",
+      "path": "build/windows_386.zip",
+      "size": 5660358,
+      "sha256": "4d4c7455d145ad916878414efeb5c4d6d426435f0d2feec8d327127b552cafb9"
+    },
+    {
+      "os": "windows",
+      "arch": "amd64",
+      "path": "build/windows_amd64.zip",
+      "size": 6010809,
+      "sha256": "10eaf714138eea77ad6b7bfb809108fd4ad86412fdf14bf4a7d64069e90991d0"
+    },
+    {
+      "os": "windows",
+      "arch": "arm64",
+      "path": "build/windows_arm64.zip",
+      "size": 5398186,
+      "sha256": "275bea76ea901f00b361454fa6b1a937ce8ec599bc8a03fb376612a0a6fdb99b"
+    }
+  ]
+}
