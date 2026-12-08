@@ -1,0 +1,9 @@
+{
+  "plugin.zyxelgs1900.name": "合勤 Zyxel GS1900",
+  "plugin.zyxelgs1900.description": "在 V2.80 或更新固件的合勤 GS1900 交换机上导入并验证 HTTPS 证书。",
+  "plugin.zyxelgs1900.access.serverUrl.label": "服务地址",
+  "plugin.zyxelgs1900.access.username.label": "用户名",
+  "plugin.zyxelgs1900.access.password.label": "密码",
+  "plugin.zyxelgs1900.access.allowInsecureConnections.label": "跳过 TLS 证书校验",
+  "plugin.zyxelgs1900.deploy.reboot.label": "部署后重启"
+}

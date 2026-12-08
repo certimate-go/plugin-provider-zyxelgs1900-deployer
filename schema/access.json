@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "zyxelgs1900",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.zyxelgs1900.access.serverUrl.label",
+        "required": true,
+        "inputType": "url",
+        "validateWhen": [
+          {
+            "field": "serverUrl",
+            "op": "ne",
+            "values": [
+              ""
+            ],
+            "validator": "url"
+          }
+        ]
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.zyxelgs1900.access.username.label",
+        "default": "admin"
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.zyxelgs1900.access.password.label",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "labelKey": "plugin.zyxelgs1900.access.allowInsecureConnections.label",
+        "default": false
+      }
+    ]
+  }
+}

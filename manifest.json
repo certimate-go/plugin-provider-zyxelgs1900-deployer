@@ -1,0 +1,16 @@
+{
+  "access_provider_type": "zyxelgs1900",
+  "binary": "zyxelgs1900.exe",
+  "capability": "deploy",
+  "category": "other",
+  "description": "Import and verify an HTTPS certificate on a Zyxel GS1900 switch with firmware V2.80 or later.",
+  "display_name_key": "plugin.zyxelgs1900.name",
+  "icon": "logo.png",
+  "priority": 100,
+  "protocol_version": 4,
+  "provider_type": "zyxelgs1900",
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}

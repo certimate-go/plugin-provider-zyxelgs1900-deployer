@@ -1,0 +1,9 @@
+{
+  "plugin.zyxelgs1900.name": "Zyxel GS1900",
+  "plugin.zyxelgs1900.description": "Import and verify an HTTPS certificate on a Zyxel GS1900 switch with firmware V2.80 or later.",
+  "plugin.zyxelgs1900.access.serverUrl.label": "Server URL",
+  "plugin.zyxelgs1900.access.username.label": "Username",
+  "plugin.zyxelgs1900.access.password.label": "Password",
+  "plugin.zyxelgs1900.access.allowInsecureConnections.label": "Skip TLS certificate verification",
+  "plugin.zyxelgs1900.deploy.reboot.label": "Reboot after deployment"
+}
